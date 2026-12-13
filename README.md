@@ -1,0 +1,26 @@
+# Stereochemistry
+
+Personal folder archive.
+
+- [Stereochemistry/Advanced Organic Stereochemistry_.pdf](Stereochemistry/Advanced%20Organic%20Stereochemistry_.pdf)
+- [Stereochemistry/Atlas of Stereochemistry_.pdf](Stereochemistry/Atlas%20of%20Stereochemistry_.pdf)
+- [Stereochemistry/Chemistry of Plant Natural Products_.pdf](Stereochemistry/Chemistry%20of%20Plant%20Natural%20Products_.pdf)
+- [Stereochemistry/Concepts and Technology in Organic Stereochemistry 2.pdf](Stereochemistry/Concepts%20and%20Technology%20in%20Organic%20Stereochemistry%202.pdf)
+- [Stereochemistry/Drug Stereochemistry_.pdf](Stereochemistry/Drug%20Stereochemistry_.pdf)
+- [Stereochemistry/Organic Mechanisms_.pdf](Stereochemistry/Organic%20Mechanisms_.pdf)
+- [Stereochemistry/Organic Stereochemistry_ Experimental and Computational Methods_.pdf](Stereochemistry/Organic%20Stereochemistry_%20Experimental%20and%20Computational%20Methods_.pdf)
+- [Stereochemistry/Percylic Chemistry_.pdf](Stereochemistry/Percylic%20Chemistry_.pdf)
+- [Stereochemistry/Principles and Applications of Stereochemistry_.pdf](Stereochemistry/Principles%20and%20Applications%20of%20Stereochemistry_.pdf)
+- [Stereochemistry/Stereochemistry and Stereoselective Synthesis_.pdf](Stereochemistry/Stereochemistry%20and%20Stereoselective%20Synthesis_.pdf)
+- [Stereochemistry/Stereochemistry of Radical Reactions_.pdf](Stereochemistry/Stereochemistry%20of%20Radical%20Reactions_.pdf)
+- [Stereochemistry/Stereochemistry Workbook_.pdf](Stereochemistry/Stereochemistry%20Workbook_.pdf)
+- [Stereochemistry/Stereochemistry_.pdf](Stereochemistry/Stereochemistry_.pdf)
+- [Stereochemistry/Stereochemistry, Conformation and Stereoselectivity.pdf](Stereochemistry/Stereochemistry%2C%20Conformation%20and%20Stereoselectivity.pdf)
+- [Stereochemistry/Topics im Stereochemistry Vol. 13](Stereochemistry/Topics%20im%20Stereochemistry%20Vol.%2013)
+- [Stereochemistry/Topics in Inorganic and Organometallic Stereochemistry_.pdf](Stereochemistry/Topics%20in%20Inorganic%20and%20Organometallic%20Stereochemistry_.pdf)
+- [Stereochemistry/Topics in Stereochemistry Vol 11.pdf](Stereochemistry/Topics%20in%20Stereochemistry%20Vol%2011.pdf)
+- [Stereochemistry/Topics in Stereochemistry Vol 15.pdf](Stereochemistry/Topics%20in%20Stereochemistry%20Vol%2015.pdf)
+- [Stereochemistry/Topics in Stereochemistry Vol 18.pdf](Stereochemistry/Topics%20in%20Stereochemistry%20Vol%2018.pdf)
+- [Stereochemistry/Topics in Stereochemistry Vol 19.pdf](Stereochemistry/Topics%20in%20Stereochemistry%20Vol%2019.pdf)
+- [Stereochemistry/Topics in Stereochemistry Vol 21.pdf](Stereochemistry/Topics%20in%20Stereochemistry%20Vol%2021.pdf)
+- [Stereochemistry/Topics in Stereochemistry Vol 24.pdf](Stereochemistry/Topics%20in%20Stereochemistry%20Vol%2024.pdf)
